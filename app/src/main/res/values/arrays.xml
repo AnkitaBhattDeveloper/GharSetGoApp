@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="construction_site_list">
+        <item>All</item>
+        <item>Downtown Tower</item>
+        <item>Riverfront Mall</item>
+        <item>Greenfield Apartments</item>
+        <item>Tech Park Campus</item>
+    </string-array>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="60dp"
+        android:textColor="@color/extra_l_black"
+        android:layout_marginVertical="5dp"
+        android:paddingHorizontal="5dp">
+
+    <TextView
+        android:id="@+id/tv_send_message"
+        style="@style/CustomTextViewStyle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding ="10dp"
+        android:layout_margin="5dp"
+        android:text="@string/lorem_ispum"
+        android:textColor="@color/extra_l_black"
+        android:background="@drawable/sender_llyt" />
+        <TextView
+            style="@style/CustomTextViewSmallStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:gravity="center|end"
+            android:drawablePadding="5dp"
+            android:layout_marginHorizontal="10dp"
+            android:textColor="@color/extra_l_black"
+            android:text="12:45 PM"
+            android:visibility="visible"/>
+    </LinearLayout>
+</LinearLayout>

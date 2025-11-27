@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background_image"
+    tools:context=".dashboard.setting.vendorProfile.VendorProfileFragment">
+
+    <include
+        android:id="@+id/inc_custom_toolbar_layout"
+        layout="@layout/custom_toolbar_layout" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/background_overlay_llyt">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_margin="10dp">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:src="@drawable/dummy_user_image" />
+
+            <TextView
+                style="@style/CustomTextViewStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="Darrel Steward"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/CustomTextViewStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:padding="0dp"
+                android:text="work profession" />
+        </LinearLayout>
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/white">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:orientation="vertical">
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recycler_view"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/rounded_border_only"
+                    android:backgroundTint="@color/extra_l_blue"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+
+                    <TextView
+                        style="@style/CustomTextViewStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_weight="1"
+                        android:text="Agent phone "
+                        android:textStyle="bold" />
+
+                    <TextView
+                        style="@style/CustomTextViewStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_weight="1"
+                        android:gravity="end|center"
+                        android:text="+91 667326767"
+                        android:textColor="@color/grey_text_color"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@color/white"
+                    android:paddingHorizontal="5dp">
+
+                    <TextView
+                        style="@style/CustomTextViewStyle"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start|center"
+                        android:layout_marginVertical="10dp"
+                        android:gravity="start"
+                        android:text="CONTRACTOR DETAILS"
+                        android:textColor="@color/l_black"
+                        android:textStyle="bold" />
+                    <ImageView
+                        android:id="@+id/iv_view_details"
+                        android:layout_width="0dp"
+                        android:layout_weight="0.1"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:padding="5dp"
+                        android:src="@drawable/resize_up_arrow"
+                        android:visibility="visible" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/contactor_llyt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="10dp"
+                    android:background="@drawable/rounded_border_only"
+                    android:backgroundTint="@color/extra_l_blue"
+                    android:orientation="vertical"
+                    android:padding="5dp"
+                    android:visibility="gone">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            style="@style/CustomTextViewStyle"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_weight="1"
+                            android:text="Name "
+                            android:textStyle="bold" />
+
+                        <TextView
+                            style="@style/CustomTextViewStyle"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_weight="1"
+                            android:gravity="end|center"
+                            android:text="Charley Graham"
+                            android:textColor="@color/grey_text_color"
+                            android:textStyle="bold" />
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_weight="1"
+                            android:text="Mobile No.  "
+                            android:textStyle="bold"
+                            android:padding="5dp"
+                            style="@style/CustomTextViewStyle"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_weight="1"
+                            android:gravity="end|center"
+                            android:text="+91 7628377837"
+                            android:textColor="@color/grey_text_color"
+                            android:textStyle="bold"
+                            android:padding="5dp"
+                            style="@style/CustomTextViewStyle"/>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_weight="1"
+                            android:text="Profession "
+                            android:textStyle="bold"
+                            android:padding="5dp"
+                            style="@style/CustomTextViewStyle"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:layout_weight="1"
+                            android:gravity="end|center"
+                            android:text="Carpenter"
+                            android:textColor="@color/grey_text_color"
+                            android:textStyle="bold"
+                            android:padding="5dp"
+                            style="@style/CustomTextViewStyle"/>
+
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                       android:orientation="horizontal"
+                        android:visibility="visible">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="start|center"
+                            android:background="@drawable/rounded_border_only"
+                            android:backgroundTint="@color/extra_l_blue"
+                            android:drawableStart="@drawable/resize_message"
+                            android:drawablePadding="8dp"
+                            android:drawableTint="@color/drawable_color"
+                            android:text="Message"
+                            android:padding="5dp"
+                            style="@style/CustomTextViewStyle"/>
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:gravity="end"
+                            android:text="📞  Call"
+                            android:padding="5dp"
+                            style="@style/CustomTextViewStyle"/>
+                    </LinearLayout>
+
+
+
+
+                </LinearLayout>
+
+                <TextView
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_margin="10dp"
+                    android:text="This app focuses on a smooth user experience, clear navigation, and a clean UI to make property browsing effortless and enjoyable" />
+
+
+                <TextView
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity=""
+                    android:layout_margin="10dp"
+                    android:background="@drawable/rounded_border_only"
+                    android:backgroundTint="@color/extra_l_blue"
+                    android:drawableStart="@drawable/resize_message"
+                    android:drawablePadding="8dp"
+                    android:drawableTint="@color/drawable_color"
+                    android:text="Message" />
+
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.xcube.construction.dashboard.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_category"
+        android:name="com.xcube.construction.dashboard.category.CategoryFragment"
+        android:label="Category"
+        tools:layout="@layout/fragment_category" />
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.xcube.construction.dashboard.chat.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/navigation_setting"
+        android:name="com.xcube.construction.dashboard.setting.SettingFragment"
+        android:label="Setting Fragment"
+        tools:layout="@layout/fragment_setting">
+        <action
+            android:id="@+id/action_setting_fragment_to_navigation_profile"
+            app:destination="@id/navigation_profile" />
+        <action
+            android:id="@+id/action_navigation_setting_to_navigation_language"
+            app:destination="@id/navigation_language" />
+        <action
+            android:id="@+id/action_navigation_setting_to_navigation_edit_profile"
+            app:destination="@id/navigation_edit_profile" />
+        <action
+            android:id="@+id/action_navigation_setting_to_navigation_contact_us"
+            app:destination="@id/navigation_contact_us" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.xcube.construction.dashboard.setting.vendorProfile.VendorProfileFragment"
+        android:label="vendor Profile Fragment"
+        tools:layout="@layout/fragment_vendor_profile" />
+    <fragment
+        android:id="@+id/navigation_language"
+        android:name="com.xcube.construction.dashboard.setting.language.LanguageFragment"
+        android:label="Language Fragment"
+        tools:layout="@layout/fragment_language" />
+
+    <fragment
+        android:id="@+id/navigation_edit_profile"
+        android:name="com.xcube.construction.dashboard.setting.vendorProfile.EditProfile"
+        android:label="Edit Profile Fragment"
+        tools:layout="@layout/fragment_edit_profile" />
+
+    <fragment
+        android:id="@+id/navigation_contact_us"
+        android:name="com.xcube.construction.dashboard.setting.contact.ContactUsFragment"
+        android:label="Contact Us Fragment"
+        tools:layout="@layout/fragment_contact_us" />
+
+
+</navigation>

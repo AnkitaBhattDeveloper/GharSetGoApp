@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_image"
+    android:orientation="vertical"
+    tools:context=".dashboard.setting.contact.ContactUsFragment">
+
+    <include
+        android:id="@+id/inc_custom_toolbar_layout"
+        layout="@layout/custom_toolbar_layout" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background_overlay_llyt"
+        android:orientation="vertical">
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="15dp"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="10dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/CustomTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Full Name * :" />
+
+                    <EditText
+                        style="@style/CustomEditTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rounded_border_only"
+                        android:ellipsize="end"
+                        android:hint="Full name"
+                        android:maxLines="2"
+                        android:padding="15dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/CustomTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Message *:"/>
+
+                    <EditText
+                        android:id="@+id/et_message"
+                        style="@style/CustomEditTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="Write your message here"
+                        android:maxLines="5"
+                        android:minLines="3"
+                        android:padding="15dp"
+                        android:background="@drawable/rounded_border_only"
+                        android:gravity="top|start"
+                        android:ellipsize="end"
+                        android:inputType="textMultiLine" />
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="10dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/CustomTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Attachment (Optional) :" />
+
+                    <TextView
+                        style="@style/CustomEditTextStyle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/rounded_border_only"
+                        android:drawableEnd="@drawable/resize_attachment"
+                        android:drawablePadding="8dp"
+                        android:drawableTint="@color/drawable_color"
+                        android:ellipsize="end"
+                        android:hint="Add Attachemnt"
+                        android:maxLines="5"
+                        android:padding="15dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_login"
+            style="@style/CustomTextViewButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start"
+            android:layout_marginHorizontal="15dp"
+            android:layout_marginVertical="12dp"
+            android:background="@drawable/button_round_gradient"
+            android:elevation="10dp"
+            android:gravity="center"
+            android:text="@string/submit" />
+        <TextView
+            style="@style/CustomTextStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginVertical="10dp"
+            android:text="You can also reach us via Call or WhatsApp: " />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:layout_marginHorizontal="15dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                style="@style/CustomTextViewButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:elevation="10dp"
+                android:gravity="center"
+                android:textSize="12sp"
+                android:text="+91 2456828378"
+                android:layout_marginHorizontal="8dp"
+                android:background="@drawable/rounded_border_only"
+                android:textColor="@color/white"
+                android:drawableTint="@color/yellow"
+                android:backgroundTint="@color/btn_blue"
+                android:paddingHorizontal="20dp"
+                android:drawableStart="@drawable/resize_phone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                style="@style/CustomTextViewButtonStyle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:elevation="10dp"
+                android:layout_marginHorizontal="8dp"
+                android:gravity="center"
+                android:text="+91 2456828378"
+                android:textSize="12sp"
+                android:paddingHorizontal="20dp"
+                android:background="@drawable/rounded_border_only"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/btn_blue"
+                android:drawableStart="@drawable/resize_whtsapp"
+                />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

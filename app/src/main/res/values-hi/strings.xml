@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">होम बिल्डर</string>
+    <string name="title_home">होम</string>
+    <string name="title_dashboard">डैशबोर्ड</string>
+    <string name="title_notifications">सूचनाएँ</string>
+    <string name="title_activity_login_screen">लॉगिन स्क्रीन</string>
+    <string name="prompt_email">ईमेल</string>
+    <string name="prompt_password">पासवर्ड</string>
+    <string name="action_sign_in">साइन इन करें</string>
+    <string name="action_sign_in_short">साइन इन</string>
+    <string name="welcome">स्वागत है!</string>
+    <string name="invalid_username">अमान्य उपयोगकर्ता नाम</string>
+    <string name="invalid_password">पासवर्ड कम से कम 6 अक्षर का होना चाहिए</string>
+    <string name="login_failed">लॉगिन असफल</string>
+    <string name="hello_blank_fragment">हैलो ब्लैंक फ़्रैगमेंट</string>
+
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">प्रथम फ़्रैगमेंट</string>
+    <string name="second_fragment_label">द्वितीय फ़्रैगमेंट</string>
+    <string name="next">आगे</string>
+    <string name="previous">पीछे</string>
+    <string name="apply">अभी आवेदन करें</string>
+    <string name="submit">जमा करें</string>
+    <string name="create_project">प्रोजेक्ट बनाएं</string>
+    <string name="project_documents">प्रोजेक्ट दस्तावेज़</string>
+    <string name="project_images">प्रोजेक्ट छवियाँ</string>
+    <string name="total_project">कुल प्रोजेक्ट</string>
+    <string name="working_project">चालू प्रोजेक्ट</string>
+    <string name="new_jobs">नई नौकरियाँ</string>
+    <string name="project_progress">प्रोजेक्ट की प्रगति</string>
+
+</resources>

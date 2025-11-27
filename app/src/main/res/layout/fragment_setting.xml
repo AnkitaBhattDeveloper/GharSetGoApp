@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_image"
+    android:orientation="vertical"
+    tools:context=".dashboard.setting.SettingFragment">
+
+    <include
+        android:id="@+id/inc_custom_toolbar_layout"
+        layout="@layout/custom_toolbar_layout" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background_overlay_llyt"
+        android:backgroundTint="@color/white"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="20dp"
+            android:backgroundTint="@color/white"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="10dp">
+
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/profileImageView"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_gravity="start|center"
+                    android:layout_weight="0.2"
+                    android:src="@drawable/user" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.8"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/CustomTextViewSmallHeadingStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start|center"
+                        android:padding="2dp"
+                        android:text="John Doe"
+                        android:textColor="@color/blue" />
+
+                    <TextView
+                        android:id="@+id/centerText"
+                        style="@style/CustomTextViewStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start|center"
+                        android:padding="2dp"
+                        android:text="+91 753675866" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/iv_view_profile"
+                    android:layout_width="0dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="start|center"
+                    android:layout_weight="0.2"
+                    android:drawableEnd="@drawable/resize_right_arrow"
+                    android:drawablePadding="8dp"
+                    android:src="@drawable/right_arrow_greyish" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginVertical="10dp"
+            android:backgroundTint="@color/white"
+            android:orientation="horizontal">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/tv_profile"
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start|center"
+                    android:drawablePadding="8dp"
+                    android:text="@string/edit_profile"
+                    android:textSize="15sp"
+                    app:drawableEndCompat="@drawable/resize_right_arrow"
+                    app:drawableStartCompat="@drawable/resize_edit_profile" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/l_grey" />
+
+                <TextView
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start|center"
+                    android:drawablePadding="8dp"
+                    android:text="@string/change_password"
+                    android:textSize="15sp"
+                    app:drawableEndCompat="@drawable/resize_right_arrow"
+                    app:drawableStartCompat="@drawable/resize_change_password" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/l_grey" />
+
+                <TextView
+                    android:id="@+id/tv_payments"
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start|center"
+                    android:drawablePadding="8dp"
+                    android:text="@string/payments"
+                    android:textSize="15sp"
+                    app:drawableEndCompat="@drawable/resize_right_arrow"
+                    app:drawableStartCompat="@drawable/resize_payment" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/white"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <TextView
+                    android:id="@+id/tv_language"
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start|center"
+                    android:drawablePadding="8dp"
+                    android:text="@string/language"
+                    android:textSize="15sp"
+                    app:drawableEndCompat="@drawable/resize_right_arrow"
+                    app:drawableStartCompat="@drawable/resize_language" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/l_grey" />
+
+                <TextView
+                    android:id="@+id/tv_contact_us"
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start|center"
+                    android:drawableStart="@drawable/resize_phone"
+                    android:drawableEnd="@drawable/resize_right_arrow"
+                    android:drawablePadding="8dp"
+                    android:text="@string/contact_us"
+                    android:textSize="15sp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_margin="10dp"
+                    android:background="@color/l_grey" />
+
+                <TextView
+                    style="@style/CustomTextViewStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="start|center"
+                    android:drawablePadding="8dp"
+                    android:text="@string/log_out"
+                    android:textSize="15sp"
+                    app:drawableEndCompat="@drawable/resize_right_arrow"
+                    app:drawableStartCompat="@drawable/resize_logout" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+    </LinearLayout>
+</LinearLayout>
+
+

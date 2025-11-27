@@ -1,0 +1,154 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ConstructionApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!--     Primary brand color.
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+         Secondary brand color.
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+         Status bar color.
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+         Customize your theme here. -->
+        <item name="windowActionBar">true</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowElevation">10dp</item>
+
+
+    </style>
+
+    <style name="Apptheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+    </style>
+
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+
+    <style name="Toolbar.TitleText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:gravity">center</item>
+        <item name="fontFamily">@font/poppins</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ConstructionApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="SplashScreenStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">5dp</item>
+        <item name="android:textStyle">bold|italic</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">@font/amita</item>
+
+    </style>
+
+    <style name="CustomEditTextStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">8dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/grey_text_color</item>
+        <item name="android:fontFamily">@font/poppins</item>
+
+    </style>
+
+    <style name="CustomTextViewStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">8dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/l_black</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+    <style name="CustomTextViewButtonStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">8dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+    <style name="CustomTextViewSmallStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">3dp</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/l_black</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+    <style name="CustomTextStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">5dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/grey_text_color</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+
+    <style name="CustomTextViewSpinnerStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/grey_text_color</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+
+    <style name="CustomTextViewHeadingStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">8dp</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/l_black</item>
+        <item name="android:fontFamily">@font/poppins</item>
+    </style>
+
+    <style name="CustomTextViewSmallHeadingStyle" parent="Widget.MaterialComponents.TextView">
+        <item name="android:padding">6dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/l_black</item>
+        <item name="android:fontFamily">@font/andika</item>
+    </style>
+
+    <style name="CustomMaterialDatePicker" parent="Theme.MaterialComponents.DayNight.Dialog">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/yellow</item>
+        <item name="colorAccent">@color/blue</item> <!-- Deprecated, use colorSecondary -->
+        <item name="colorSecondary">@color/yellow</item>
+
+        <!-- Background -->
+       <!-- <item name="materialCalendarTheme">@style/CustomCalendarTheme</item>-->
+    </style>
+
+    <!-- Custom calendar theme for inner text/padding customizations -->
+    <style name="CustomCalendarTheme" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <!-- Change header (month/year) text style -->
+        <item name="materialCalendarHeaderTitle">@style/CalendarHeaderText</item>
+        <item name="materialCalendarDayOfWeekLabel">@style/CalendarWeekDayText</item>
+        <item name="materialCalendarDay">@style/CalendarDayText</item>
+    </style>
+
+    <!-- Style for header -->
+    <style name="CalendarHeaderText" parent="TextAppearance.MaterialComponents.Headline6">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:textColor">@color/purple_200</item>
+    </style>
+
+    <!-- Style for week days -->
+    <style name="CalendarWeekDayText" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:textColor">@android:color/holo_blue_light</item>
+    </style>
+
+    <!-- Style for calendar days -->
+    <style name="CalendarDayText" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+
+
+</resources>

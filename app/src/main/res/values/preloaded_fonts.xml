@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/agbalumo</item>
+        <item>@font/alkatra</item>
+        <item>@font/amarante</item>
+        <item>@font/amita</item>
+        <item>@font/andika</item>
+        <item>@font/inter</item>
+        <item>@font/nunito</item>
+        <item>@font/open_sans</item>
+        <item>@font/poppins</item>
+    </array>
+</resources>
